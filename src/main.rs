@@ -16,6 +16,10 @@ fn main() {
         (1, 2) => days::day01::part2(&input),
         (2, 1) => days::day02::part1(&input),
         (2, 2) => days::day02::part2(&input),
+        (3, 1) => days::day03::part1(&input),
+        (3, 2) => days::day03::part2(&input),
+        (4, 1) => days::day04::part1(&input),
+        (4, 2) => days::day04::part2(&input),
         _ => panic!("unsupported day/part"),
     };
 
